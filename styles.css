@@ -43,7 +43,7 @@ img{                               /* centering the image by making it into a bl
   display: block;
   margin-left: auto;
   margin-right:auto;
-  margin-top: -20px;
+  margin-top: -25px;
 }
 
 hr {                               /* The division line also needs some styling */

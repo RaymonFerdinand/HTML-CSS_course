@@ -23,12 +23,12 @@ h1, h2, p {                        /* you can do multiple types at once. Here i 
   display: inline-block;          /* with the inline block it is easier to control widths and text alignment */
 }
 
-.flavor, .dessert {
+.flavor, .dessert {               /* styling 2 classes at once, since they both need the same style Putting the width at a 75/25 ratio in order to create some space and aligning properly. */
   text-align: left;
   width: 75%;
 }
 
-.price {
+.price {                          /* same as flavor and dessert, except on the right */
   text-align: right;
   width: 25%;
 }

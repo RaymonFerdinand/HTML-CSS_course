@@ -9,6 +9,8 @@ body {                                                                          
 
 h1 {
   font-size: 40px;
+  margin-top: 0; /* removing the default browser margin for the top. */
+  margin-bottom: 15px; /* Setting the spacing right between the h1 element and the p elemnent with class 'established'*/
 }
 
 h2 {
@@ -37,17 +39,17 @@ h1, h2, p {                        /* you can do multiple types at once. Here i 
   max-width: 500px;
 }
 
-hr {
+hr {                               /* The division line also needs some styling */
   height: 2px;
   background-color: brown;
   border-color: brown;
 }
 
-.bottom-line{
+.bottom-line{                      /* Adjusting the spacing between the bottom hr line and the text above it*/
   margin-top: 25px;
 }
 
-h1, h2 {
+h1, h2 {                           /* Adjusting the font of the h1 and h2 lines so that they match and are distinct. Seriff in this case is the fallback in case Impact is not available in the browser.*/      
   font-family: Impact, serif;
 }
 
@@ -69,7 +71,35 @@ h1, h2 {
   width: 25%;
 }
 
+/*styling the footer*/
 
+footer{
+  font-size: 14px;
+}
+
+address{
+  font-style: normal;         /* default style for address is 'italic', setting it to normal */
+}
+
+.address{                     /* Making the bottom spacing match the top spacing */
+  margin-bottom: 5px;
+}
+
+a{                            /* Styling the anchor element link so that it is different from the default and does not change color when clicked on */
+  color: black;
+}
+
+a:visited{                    /*now it will turn gray when clicked on. a:visited is a pseudo selector for 'a' only in the visited state. */
+  color: gray
+}
+
+a:hover {                     /*now it will turn brown when hovering the mouse over it. a:hover is a pseudo selector for a link only in the hover state. */
+  color: brown;
+}
+
+a:active {                    /*now it will turn white when clicked. a:active is a pseudo selector for a link only in the active state. */
+  color: white;
+}
 
 
 

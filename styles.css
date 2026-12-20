@@ -39,6 +39,12 @@ h1, h2, p {                        /* you can do multiple types at once. Here i 
   max-width: 500px;
 }
 
+img{                               /* centering the image by making it into a block and using the margin properties witj 'auto' */
+  display: block;
+  margin-left: auto;
+  margin-right:auto
+}
+
 hr {                               /* The division line also needs some styling */
   height: 2px;
   background-color: brown;

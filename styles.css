@@ -1,25 +1,29 @@
 /* this is a css file for the cafe menu webpage. Go ahead and copy this and use it as a base. */
 
-body {
-  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);
+body {                                                                                  /* a type selector styles all the elements of this type. */
+  background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);    /* Styling with a background image */
 }
 
-h1, h2, p {
+h1, h2, p {                        /* you can do multiple types at once. Here i align all h1, h2 and p elements to the center*/
   text-align: center;
 }
 
-.menu {
-  width: 80%;
-  background-color: burlywood;
-  margin-left: auto;
-  margin-right: auto;
+.menu {                           /* class selector for the menu class */
+  width: 80%;                     /* Sets the width to a percentage of the page width */
+  background-color: burlywood;    /* sets the background color */
+  margin-left: auto;              /* aligns everything  */
+  margin-right: auto;             /* aligns everything */
+  padding-left: 20px;             /* creates some space on the left */
+  padding-right: 20px;            /* creates some space on the right */
+  padding-top: 20px;              /* creates some space from the top of the page */
+  padding-bottom: 20px;           /* creates some space from the bottom of the page */
 }
 
-.item p {
-  display: inline-block;
+.item p {                         /* styling all the p elements in the item class */
+  display: inline-block;          /* with the inline block it is easier to control widths and text alignment */
 }
 
-.flavor {
+.flavor, .dessert {
   text-align: left;
   width: 75%;
 }

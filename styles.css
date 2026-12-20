@@ -1,7 +1,21 @@
 /* this is a css file for the cafe menu webpage. Go ahead and copy this and use it as a base. */
 
+
 body {                                                                                  /* a type selector styles all the elements of this type. */
   background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);    /* Styling with a background image */
+  font-family: sans-serif
+}
+
+h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 30px;
+}
+
+.established {
+  font-style: italic;
 }
 
 h1, h2, p {                        /* you can do multiple types at once. Here i align all h1, h2 and p elements to the center*/
@@ -13,11 +27,25 @@ h1, h2, p {                        /* you can do multiple types at once. Here i 
   background-color: burlywood;    /* sets the background color */
   margin-left: auto;              /* aligns everything  */
   margin-right: auto;             /* aligns everything */
-  padding-left: 20px;             /* creates some space on the left */
-  padding-right: 20px;            /* creates some space on the right */
-  padding-top: 20px;              /* creates some space from the top of the page */
-  padding-bottom: 20px;           /* creates some space from the bottom of the page */
+
+  /*padding-left: 20px;            creates some space on the left */
+  /*padding-right: 20px;           creates some space on the right */
+  /*padding-top: 20px;             creates some space from the top of the page */
+  /*padding-bottom: 20px;          creates some space from the bottom of the page */
+  padding: 20px;                   /* padding for all the sides at once */
+  max-width: 500px;
 }
+
+hr {
+  height: 2px;
+  background-color: brown;
+  border-color: brown;
+}
+
+h1, h2 {
+  font-family: Impact, serif;
+}
+
 
 .item p {                         /* styling all the p elements in the item class */
   display: inline-block;          /* with the inline block it is easier to control widths and text alignment */
@@ -32,3 +60,8 @@ h1, h2, p {                        /* you can do multiple types at once. Here i 
   text-align: right;
   width: 25%;
 }
+
+
+
+
+

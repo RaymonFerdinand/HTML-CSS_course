@@ -4,6 +4,7 @@
 body {                                                                                  /* a type selector styles all the elements of this type. */
   background-image: url(https://cdn.freecodecamp.org/curriculum/css-cafe/beans.jpg);    /* Styling with a background image */
   font-family: sans-serif
+  padding: 20px;
 }
 
 h1 {
@@ -42,6 +43,10 @@ hr {
   border-color: brown;
 }
 
+.bottom-line{
+  margin-top: 25px;
+}
+
 h1, h2 {
   font-family: Impact, serif;
 }
@@ -49,6 +54,9 @@ h1, h2 {
 
 .item p {                         /* styling all the p elements in the item class */
   display: inline-block;          /* with the inline block it is easier to control widths and text alignment */
+  margin-top: 5px;
+  margin-bottom: 5px;
+  font-size: 18px; 
 }
 
 .flavor, .dessert {               /* styling 2 classes at once, since they both need the same style Putting the width at a 75/25 ratio in order to create some space and aligning properly. */

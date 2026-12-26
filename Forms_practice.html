@@ -1,0 +1,143 @@
+<!-- Here i practice with forms, which are user inputs which collect data from users sending it to a database.-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hotel Feedback Form</title>
+  </head>
+  <body>
+    <header>
+      <h1>Hotel Feedback Form</h1>
+      <p>
+        Thank you for staying with us. Please provide feedback on your recent
+        stay.
+      </p>
+    </header>
+    <main>
+      <form method="POST" action="https://hotel-feedback.freecodecamp.org"> <!-- the form element sets the form, the action attribute sets the url where the data will be sent -->
+        <fieldset>                                                          <!-- with the fieldset element, you divide the form up into parts -->
+          <legend>Personal Information</legend>                             <!-- text for on the fieldset -->
+          
+           <!-- Input elements in forms can be of several types. In the case of the following, plain text. They all have a label element asssociated with them.
+           The 'id' attribute of the input element must match the 'for' attribute of the label element.The 'name' attribute is for the receiver of the information. 
+           'placeholder' will place a hint for the user inside the input box. 'required' will make it so that the information must be filled in before the form can 
+           be submitted. The 'size' attributw sets the visible character width (e.g. the number of characters that is visible to the user).-->
+          
+           <input                                                            
+            type="text" 
+            id="full-name" 
+            name="name" 
+            placeholder="e.g., John Doe" 
+            required 
+            size="20"> 
+
+          <label for="full-name">Name (required):</label>
+
+          <!-- another input element, this time of the type 'email' -->
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+            size="20"
+          />
+          <label for="email">Email address (required):</label>
+
+          <!-- another input element, this time of the type 'number'. The 'min' and 'max' attribute set a minimum and maximum value for that number. -->
+          
+          <input 
+            type="number" 
+            name="age" 
+            id="age" 
+            min="3"
+            max="100" 
+          />
+          <label for="age">Age (optional):</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Was this your first time at our hotel?</legend>
+
+          <!-- The 'radio' type is for yes/no questions. Two inputs are defined with the same name so only one checkbox can be filled in and will send the information to the receiver. 
+          The value attribute is the value that will be sent to the receiver when that box is ticked.-->
+          
+          <input id="yes-option" type="radio" name="hotel-stay" value="yes" />
+          <label for="yes-option">Yes</label>
+          
+          <input id="no-option" type="radio" name="hotel-stay" value="no" />
+          <label for="no-option">No</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            Why did you choose to stay at our hotel? (Check all that apply)
+          </legend>
+
+          <!-- The 'checkbox' type is similar to the radio type, except that more than one box can be ticked for the same 'name' attribute. Other than that it works exactly 
+          the same way as the radio type.-->
+          <input type="checkbox" id="ads" name="choice" value="ads" />
+          <label for="ads">Social Media Ads</label>
+
+          <input
+            type="checkbox"
+            id="recommendation"
+            name="choice"
+            value="recommendation"
+          />
+          <label for="recommendation">Personal Recommendation</label>
+          
+          <input type="checkbox" id="location" name="choice" value="location" />
+          <label for="location">Location</label>
+
+          <input
+            checked
+            type="checkbox"
+            id="reputation"
+            name="choice"
+            value="reputation"
+          />
+          <label for="reputation">Reputation</label>
+          
+          <input type="checkbox" id="price" name="choice" value="price" />
+          <label for="price">Price</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ratings</legend>
+
+          <!-- The select element is for drop-down menus. Just like input elements it has a label element associated with it. This element however, is not void and contains option elements detailing the
+          options in the drop-down menu. The 'selected' attribute selects one of them by default. The 'value' element is for the receiver of the information.-->
+
+          <select name="service" id="service">
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option selected value="excellent">Excellent</option>
+          </select>
+          <label for="service">How was the service?</label>
+
+          <label for="food">How was the food?</label>
+
+          <select name="food" id="food">
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>
+            <option value="good">Good</option>
+            <option value="very-good">Very Good</option>
+            <option selected value="excellent">Excellent</option>
+          </select>
+        </fieldset>
+
+        <!-- The textarea element allows a user to type in information themselves. It also has a label element associated with it that must match its 'for' attribute to the 'id'. The 'cols' and 'rows'
+        attribute set respectively the width of the area in average characters and the height of the area in lines of text.-->
+        <textarea cols="30" rows="10" name="comments" id="comments"></textarea>
+        <label for="comments">Other Comments?</label>
+
+        <!-- A button element of the type 'submit' lets you submit the form-->
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+  </body>
+</html>

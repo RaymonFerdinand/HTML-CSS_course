@@ -1,0 +1,70 @@
+<!-- coolness survey form-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Survey Form</title>
+  </head>
+
+  <body>
+    <h1 id="title">Survey Form</h1>
+    <p id="description"> How cool am I?</p>
+
+    <form id="survey-form">
+      <label id= "name-label" for="name">Name</label>
+      <input id="name", name="name" type= "text" required placeholder="Cool Boy"></input>
+      <br>
+      
+      <label id="email-label" for="email">Email</label>
+      <input id="email", name="email" type= "email" required placeholder="example@email.com"></input>
+      <br>
+      
+      <label id="number-label" for="number">age (optional)</label>
+      <input id="number", name="age" type= "number" min="3" max="75"
+      placeholder="4"></input>
+
+      <p>How cool am I?</p>
+      <select id="dropdown">
+        <option value="very cool">Very Cool</option>
+        <option value="cool">Cool</option>
+        <option value="average">Average</option>
+        <option value="lame">Lame</option>
+        <option value="lame-ass">Lame-ass</option>
+      </select>
+      <br>
+
+      <p>Are you cooler than me?</p>
+      
+      <input id="yes-option" type="radio" name="cooler?" value="yes"></input>
+      <label for="yes-option">Yes</label>
+
+      
+      <input id="no-option" type="radio" name="cooler?" value="no"></input>
+      <label for="no-option">No</label>
+
+      <input id="maybe-option" type="radio" name="cooler?" value="maybe"></input>
+      <label for="maybe-option">Maybe</label>
+
+      <br>
+
+      <p>How can I improve my coolness?</p>
+
+      <input id="coolness-1" type="checkbox" name="coolness-improvement" value="grow my hair"></input>
+      <label for="coolness-1">Grow my hair</label>
+
+      <input id="coolness-2" type="checkbox" name="coolness-improvement" value="grow a beard"></input>
+      <label for="coolness-2">Grow a beard</label>
+
+      <input id="coolness-3" type="checkbox" name="coolness-improvement" value="learn magic tricks"></input>
+      <label for="coolness-3">Learn magic tricks</label>
+      <br>
+
+      <p>any other comments? Improve my coolness with your feedback!</p>
+      <textarea id="other comments" placeholder="leave comment here"></textarea>
+      <br>
+
+      <button id="submit" type="submit">Submit Form</button>
+    </form>
+  </body>
+</html>

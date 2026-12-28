@@ -1,0 +1,29 @@
+<!-- A simple audio volume regulator. The only new thing here is use of the aria-labelledby attribute and the span element. A span element is used to isolate specific bits
+of the webpage in order to, for example, use aria labels for accessibility (which you see here), or styling them with CSS. aria-labelledby adds extra semantic meaning to the volume control
+for screen readers. By using aria it becomes clear for those users that the range input that is on the page is for adjusting volume. This is indicated by the id's of the span elements,
+which serve as the aria labels in this case. If there is no id, and you want to describe within the aria label directly, use aria-label in stead of aria-labelledby. You can also use 
+aria-hidden="true" to hide things from screen readers such as elements that are purely decorative.-->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>Accessible Controls</title>
+  </head>
+  <body>
+
+    <h1>Audio Controls</h1>
+
+    <button type="button">Play</button>
+
+    <div>
+      <span id="volume-label">Volume</span>
+      <span id="volume-description">Adjust the sound level</span>
+      <input type="range" min="0" max="100" value="50"
+        aria-labelledby="volume-label volume-description">
+    </div>
+
+    <button type="button">Mute</button>    
+
+  </body>
+</html>
